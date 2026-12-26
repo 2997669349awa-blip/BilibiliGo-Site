@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "0.0.1",
-  "url": "https://2997669349awa-blip.github.io/BilibiliGo-Site/BilibiliGo-0.0.1.apk",
+  "versionCode": 7,
+  "versionName": "0.0.2",
+  "url": "https://2997669349awa-blip.github.io/BilibiliGo-Site/BilibiliGo-0.0.2.apk",
   "page": "https://2997669349awa-blip.github.io/BilibiliGo-Site/",
-  "notes": "1. 修复关于页面崩溃\n2. 修复 Toy 游戏无法游玩\n3. 支持发布评论\n4. 新增后台播放与通知栏控制\n5. 导航栏 UI 与动效优化\n6. 新增推荐页：上下滑动切换下一个全新视频\n7. 横屏支持点赞/收藏/投币，评论从右侧划出"
+  "notes": "1. 修复退出视频后仍继续播放\n2. 修复 Toy 游戏主体空白\n3. 首页改版：分区（游戏/音乐/解说/探索/动漫）+ 无上限视频流\n4. 新增弹幕接收与横屏发送\n5. 横屏 UI 点击屏幕才亮出，修复播放/暂停图标\n6. 导航栏与系统栏配色统一\n7. 关于页新增历史更新记录\n8. 实验性功能新增 AI 助手（多供应商/自定义/Markdown/AI 找视频）\n9. 转场动画优化"
 }

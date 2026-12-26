@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Bilibili go — 轻量 B 站客户端</title>
-<meta name="description" content="Bilibili go 官方下载页，支持精选视频、推荐刷视频、Toy 互动游玩、三连与账号收藏。">
+<meta name="description" content="Bilibili go 官方下载页，支持精选视频、首页分区刷视频、弹幕、Toy 互动游玩、AI 助手与三连。">
 <style>
   :root { --pink:#FB7299; --pink-deep:#F25C8A; --ink:#18191C; --ink2:#61666D; --ink3:#9499A0; --bg:#FFF7FA; --card:#FFFFFF; }
   * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
@@ -42,10 +42,10 @@
   <div class="hero">
     <img class="app-icon" src="./icon.png" alt="Bilibili go 图标">
     <h1 class="brand">Bilibili go</h1>
-    <p class="slogan">精选视频 · 推荐刷视频 · Toy 互动 · 轻量流畅的 B 站客户端</p>
-    <div class="badge" id="versionBadge">0.0.1 正式版</div>
+    <p class="slogan">精选视频 · 首页分区 · 弹幕互动 · Toy 游玩 · AI 助手</p>
+    <div class="badge" id="versionBadge">0.0.2</div>
     <div style="margin-top:22px">
-      <a class="btn" href="./BilibiliGo-0.0.1.apk" download="BilibiliGo-0.0.1.apk">下载 Android 安装包</a>
+      <a class="btn" href="./BilibiliGo-0.0.2.apk" download="BilibiliGo-0.0.2.apk">下载 Android 安装包</a>
       <div class="btn-hint">Android 8.0 及以上 · 签名与历史版本一致，可直接覆盖安装</div>
     </div>
   </div>
@@ -53,25 +53,27 @@
   <div class="card">
     <h2>功能亮点</h2>
     <div class="grid">
-      <div class="feat"><b>精选推荐</b><span>双列视频流，手动刷新，不打扰</span></div>
-      <div class="feat"><b>推荐刷视频</b><span>上下滑动切换下一个全新视频</span></div>
+      <div class="feat"><b>精选视频</b><span>双列视频流，手动刷新，不打扰</span></div>
+      <div class="feat"><b>首页分区</b><span>游戏 / 音乐 / 解说 / 探索 / 动漫，无上限刷视频</span></div>
+      <div class="feat"><b>弹幕互动</b><span>接收普通与高级弹幕，横屏可直接发送</span></div>
       <div class="feat"><b>Toy 游玩</b><span>内置哔哩哔哩 Toy 互动小游戏</span></div>
+      <div class="feat"><b>AI 助手</b><span>实验性功能，多供应商 / 自定义 / Markdown / AI 找视频</span></div>
       <div class="feat"><b>完整播放</b><span>后台播放、通知栏控制、三连与评论</span></div>
-      <div class="feat"><b>横屏交互</b><span>横屏三连，评论从右侧划出</span></div>
-      <div class="feat"><b>我的内容</b><span>收藏、历史、投稿与 UP 主主页</span></div>
     </div>
   </div>
 
   <div class="card">
-    <h2>0.0.1 正式版更新内容</h2>
+    <h2>0.0.2 更新内容</h2>
     <ul class="notes">
-      <li>修复点击关于页面崩溃</li>
-      <li>修复哔哩哔哩 Toy 游戏主体无法渲染</li>
-      <li>新增发布评论功能</li>
-      <li>新增后台播放，通知栏可控制播放/暂停/关闭</li>
-      <li>底部导航栏 UI 与弹性动效优化</li>
-      <li>新增「推荐」页：上下滑动切换下一个全新视频，横屏同样支持</li>
-      <li>横屏下可点赞、收藏、投币，评论从右侧滑出</li>
+      <li>修复退出视频页面后仍继续播放的 bug</li>
+      <li>修复 Toy 游戏主体空白（保留官方 iframe 容器并全屏适配）</li>
+      <li>推荐页改为「首页」，新增游戏 / 音乐 / 解说 / 探索 / 动漫分区，视频流无上限</li>
+      <li>新增弹幕：普通 / 顶部 / 底部 / 高级弹幕接收，横屏下方输入框发送</li>
+      <li>横屏 UI 改为点击屏幕才亮出并自动隐藏，修复播放/暂停图标不同步</li>
+      <li>导航栏、系统栏与播放页配色统一，消除割裂</li>
+      <li>关于页新增历史更新记录与实验性功能</li>
+      <li>实验性功能新增 AI 助手：文心一言 / DeepSeek / Kimi / 混元 HY / 自定义供应商</li>
+      <li>整体转场动画优化</li>
     </ul>
   </div>
 
