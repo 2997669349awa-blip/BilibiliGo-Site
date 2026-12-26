@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "v0.0.1 beta5",
-  "url": "https://2997669349awa-blip.github.io/BilibiliGo-Site/BilibiliGo-v0.0.1-beta5.apk",
+  "versionCode": 6,
+  "versionName": "0.0.1",
+  "url": "https://2997669349awa-blip.github.io/BilibiliGo-Site/BilibiliGo-0.0.1.apk",
   "page": "https://2997669349awa-blip.github.io/BilibiliGo-Site/",
-  "notes": "1. 修复播放时中央与左下角图标状态不同步\n2. 修复评论区头像空白\n3. 播放视频吸顶，翻评论不再滚走\n4. 底部导航改为圆形图标\n5. 修复哔哩哔哩 Toy 无法游玩\n6. 「我的」新增关于页与贡献者（小云go）\n7. 新增自动检测更新"
+  "notes": "1. 修复关于页面崩溃\n2. 修复 Toy 游戏无法游玩\n3. 支持发布评论\n4. 新增后台播放与通知栏控制\n5. 导航栏 UI 与动效优化\n6. 新增推荐页：上下滑动切换下一个全新视频\n7. 横屏支持点赞/收藏/投币，评论从右侧划出"
 }

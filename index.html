@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Bilibili go — 轻量 B 站客户端</title>
-<meta name="description" content="Bilibili go 官方下载页，支持精选视频、Toy 互动游玩、三连与账号收藏。">
+<meta name="description" content="Bilibili go 官方下载页，支持精选视频、推荐刷视频、Toy 互动游玩、三连与账号收藏。">
 <style>
   :root { --pink:#FB7299; --pink-deep:#F25C8A; --ink:#18191C; --ink2:#61666D; --ink3:#9499A0; --bg:#FFF7FA; --card:#FFFFFF; }
   * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
@@ -42,10 +42,10 @@
   <div class="hero">
     <img class="app-icon" src="./icon.png" alt="Bilibili go 图标">
     <h1 class="brand">Bilibili go</h1>
-    <p class="slogan">精选视频 · Toy 互动 · 轻量流畅的 B 站客户端</p>
-    <div class="badge" id="versionBadge">v0.0.1 beta5</div>
+    <p class="slogan">精选视频 · 推荐刷视频 · Toy 互动 · 轻量流畅的 B 站客户端</p>
+    <div class="badge" id="versionBadge">0.0.1 正式版</div>
     <div style="margin-top:22px">
-      <a class="btn" href="./BilibiliGo-v0.0.1-beta5.apk" download="BilibiliGo-v0.0.1-beta5.apk">下载 Android 安装包</a>
+      <a class="btn" href="./BilibiliGo-0.0.1.apk" download="BilibiliGo-0.0.1.apk">下载 Android 安装包</a>
       <div class="btn-hint">Android 8.0 及以上 · 签名与历史版本一致，可直接覆盖安装</div>
     </div>
   </div>
@@ -54,22 +54,24 @@
     <h2>功能亮点</h2>
     <div class="grid">
       <div class="feat"><b>精选推荐</b><span>双列视频流，手动刷新，不打扰</span></div>
+      <div class="feat"><b>推荐刷视频</b><span>上下滑动切换下一个全新视频</span></div>
       <div class="feat"><b>Toy 游玩</b><span>内置哔哩哔哩 Toy 互动小游戏</span></div>
-      <div class="feat"><b>完整播放</b><span>吸顶播放、倍速、三连与评论</span></div>
+      <div class="feat"><b>完整播放</b><span>后台播放、通知栏控制、三连与评论</span></div>
+      <div class="feat"><b>横屏交互</b><span>横屏三连，评论从右侧划出</span></div>
       <div class="feat"><b>我的内容</b><span>收藏、历史、投稿与 UP 主主页</span></div>
     </div>
   </div>
 
   <div class="card">
-    <h2>v0.0.1 beta5 更新内容</h2>
+    <h2>0.0.1 正式版更新内容</h2>
     <ul class="notes">
-      <li>修复播放时中央圆圈与左下角图标状态不同步</li>
-      <li>修复评论区头像空白</li>
-      <li>播放视频吸顶，翻评论不再滚走</li>
-      <li>底部导航栏改为圆形图标</li>
-      <li>修复哔哩哔哩 Toy 无法游玩</li>
-      <li>「我的」新增关于页与贡献者（小云go）</li>
-      <li>新增自动检测更新</li>
+      <li>修复点击关于页面崩溃</li>
+      <li>修复哔哩哔哩 Toy 游戏主体无法渲染</li>
+      <li>新增发布评论功能</li>
+      <li>新增后台播放，通知栏可控制播放/暂停/关闭</li>
+      <li>底部导航栏 UI 与弹性动效优化</li>
+      <li>新增「推荐」页：上下滑动切换下一个全新视频，横屏同样支持</li>
+      <li>横屏下可点赞、收藏、投币，评论从右侧滑出</li>
     </ul>
   </div>
 
