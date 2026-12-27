@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "0.0.2",
-  "url": "https://2997669349awa-blip.github.io/BilibiliGo-Site/BilibiliGo-0.0.2.apk",
+  "versionCode": 8,
+  "versionName": "0.0.3",
+  "url": "https://2997669349awa-blip.github.io/BilibiliGo-Site/BilibiliGo-0.0.3.apk",
   "page": "https://2997669349awa-blip.github.io/BilibiliGo-Site/",
-  "notes": "1. 修复退出视频后仍继续播放\n2. 修复 Toy 游戏主体空白\n3. 首页改版：分区（游戏/音乐/解说/探索/动漫）+ 无上限视频流\n4. 新增弹幕接收与横屏发送\n5. 横屏 UI 点击屏幕才亮出，修复播放/暂停图标\n6. 导航栏与系统栏配色统一\n7. 关于页新增历史更新记录\n8. 实验性功能新增 AI 助手（多供应商/自定义/Markdown/AI 找视频）\n9. 转场动画优化"
+  "notes": "1. 修复主页位置：原「精选」改回「主页」，AI 移到导航栏\n2. 继续修复 Toy 无法游玩\n3. 视频页右侧按钮顺序：点赞、评论、投币、收藏\n4. 刷视频改为跟手上下滑动翻页\n5. 弹幕字号/透明度/速度/区域可调（横屏设置、竖屏长按）\n6. AI 助手支持深度思考与流式输出\n7. 推荐页名称改回「推荐」\n8. 自动旋转到横屏自动全屏\n9. 退出视频默认停止播放\n10. 修复通知栏无法关闭/恢复播放\n11. 重绘暂停按钮\n12. 暂停/继续过渡动画"
 }
