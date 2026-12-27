@@ -43,9 +43,9 @@
     <img class="app-icon" src="./icon.png" alt="Bilibili go 图标">
     <h1 class="brand">Bilibili go</h1>
     <p class="slogan">主页推荐 · 跟手刷视频 · 可调弹幕 · Toy 游玩 · AI 深度思考</p>
-    <div class="badge" id="versionBadge">0.0.4</div>
+    <div class="badge" id="versionBadge">0.0.5</div>
     <div style="margin-top:22px">
-      <a class="btn" href="./BilibiliGo-0.0.4.apk" download="BilibiliGo-0.0.4.apk">下载 Android 安装包</a>
+      <a class="btn" href="./BilibiliGo-0.0.5.apk" download="BilibiliGo-0.0.5.apk">下载 Android 安装包</a>
       <div class="btn-hint">Android 8.0 及以上 · 签名与历史版本一致，可直接覆盖安装</div>
     </div>
   </div>
@@ -54,28 +54,29 @@
     <h2>功能亮点</h2>
     <div class="grid">
       <div class="feat"><b>主页视频</b><span>双列视频流，手动刷新，不打扰</span></div>
-      <div class="feat"><b>首页分区</b><span>游戏 / 音乐 / 解说 / 探索 / 动漫，无上限刷视频</span></div>
+      <div class="feat"><b>首页分区</b><span>游戏（可选具体游戏）/ 音乐 / 解说 / 探索 / 动漫，无上限刷视频</span></div>
       <div class="feat"><b>弹幕互动</b><span>字号 / 透明度 / 速度 / 区域可调，横屏设置、竖屏长按</span></div>
-      <div class="feat"><b>Toy 游玩</b><span>直载官方页面，与浏览器一致体验</span></div>
-      <div class="feat"><b>AI 助手</b><span>深度思考、流式输出、联网搜索、B 站视频检索</span></div>
+      <div class="feat"><b>Toy 游玩</b><span>顶层直载官方内页，移除回跳限制，更接近浏览器体验</span></div>
+      <div class="feat"><b>AI 助手</b><span>深度思考、流式输出、联网搜索、B 站视频检索、工具调用引用提示</span></div>
       <div class="feat"><b>完整播放</b><span>后台播放、通知栏控制、三连与评论</span></div>
     </div>
   </div>
 
   <div class="card">
-    <h2>0.0.4 更新内容</h2>
+    <h2>0.0.5 更新内容</h2>
     <ul class="notes">
-      <li>继续修复 Toy：改为与浏览器一致的直载方式加载官方页面</li>
-      <li>后台播放默认不自动继续：切到后台自动暂停，可在通知栏手动恢复</li>
-      <li>推荐页预取下一个视频地址并用封面过渡，修复滑动加载割裂与黑屏</li>
-      <li>推荐页列表与进度持久化，切走再回来下一条视频保持一致</li>
-      <li>推荐页竖屏评论区改为从底部弹出到屏幕中部</li>
-      <li>修复推荐页横屏无法暂停视频</li>
-      <li>AI 助手支持联网搜索最新消息，并可检索 B 站视频作为回答依据</li>
-      <li>弹幕改用逐帧绘制，修复一卡一卡与滑动黑屏</li>
-      <li>新增弹幕总开关，竖屏长按视频或横屏设置中均可关闭弹幕</li>
-      <li>新增开屏动画</li>
-      <li>修复推荐页横屏无法上下滑动切换视频</li>
+      <li>修复推荐页游戏分区内容集中在 4 月旧视频的问题，改用实时搜索源</li>
+      <li>游戏分区新增细分游戏选择：我的世界、三角洲行动、和平精英、金铲铲之战、迷你枪战精英、迷你世界、鸣潮、原神等</li>
+      <li>重绘暂停与播放按钮，统一为更简洁的抖音风格</li>
+      <li>修复首次点击推荐页内容没有刷新的问题</li>
+      <li>开屏动画改为纯白背景，中心为应用图标，图标右侧为进度条</li>
+      <li>推荐页预测并预缓存后面 30 个视频的播放地址，切换视频更流畅</li>
+      <li>优化播放与列表刷新流畅度</li>
+      <li>重构 Toy 加载：顶层直载官方内页并移除回跳限制，使用系统 WebView 真实内核 UA</li>
+      <li>AI 调用工具时显示「&gt; 调用工具…」引用提示，不再清空内容造成闪回</li>
+      <li>AI 联网搜索优化：时效问题主动联网检索并注入当前日期</li>
+      <li>贡献者页新增 DeepSeek V4.1 flash、Hy4.1 flash（代码生成）</li>
+      <li>修复部分视频无法播放、加载时间长的问题，支持播放失败重试</li>
     </ul>
   </div>
 
