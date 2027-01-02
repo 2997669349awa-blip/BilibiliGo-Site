@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Bilibili go — 轻量 B 站客户端</title>
-<meta name="description" content="Bilibili go 官方下载页，支持精选视频、首页分区刷视频、弹幕、Toy 互动游玩、AI 助手与三连。">
+<meta name="description" content="Bilibili go 官方下载页，支持精选视频、首页分区刷视频、弹幕、Toy 互动游玩、直播与三连。">
 <style>
   :root { --pink:#FB7299; --pink-deep:#F25C8A; --ink:#18191C; --ink2:#61666D; --ink3:#9499A0; --bg:#FFF7FA; --card:#FFFFFF; }
   * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
@@ -42,10 +42,10 @@
   <div class="hero">
     <img class="app-icon" src="./icon.png" alt="Bilibili go 图标">
     <h1 class="brand">Bilibili go</h1>
-    <p class="slogan">三套界面风格随心换 · 推荐已去重 · AI 历史侧边栏 · 刷视频与直播</p>
-    <div class="badge" id="versionBadge">0.0.9</div>
+    <p class="slogan">三套界面风格随心换 · 推荐更快更热门 · 干净畅玩 Toy · 横竖屏随心刷</p>
+    <div class="badge" id="versionBadge">0.1.0</div>
     <div style="margin-top:22px">
-      <a class="btn" href="./BilibiliGo-0.0.9.apk" download="BilibiliGo-0.0.9.apk">下载 Android 安装包</a>
+      <a class="btn" href="./BilibiliGo-0.1.0.apk" download="BilibiliGo-0.1.0.apk">下载 Android 安装包</a>
       <div class="btn-hint">Android 8.0 及以上 · 签名与历史版本一致，可直接覆盖安装</div>
     </div>
   </div>
@@ -53,39 +53,48 @@
   <div class="card">
     <h2>功能亮点</h2>
     <div class="grid">
-      <div class="feat"><b>三套界面风格</b><span>原UI、迎新春、玻璃三选一；玻璃主题拥有类导航栏磨砂玻璃质感</span></div>
-      <div class="feat"><b>推荐不再重复</b><span>跨主页与推荐页持久过滤已曝光内容，每次刷新随机混流新内容</span></div>
-      <div class="feat"><b>AI 对话工作台</b><span>加高输入框左选模型、右发送与思考/联网；右上角三横线打开历史侧边栏</span></div>
-      <div class="feat"><b>官方模型图标</b><span>贡献者中的 DeepSeek、腾讯混元、Kimi 均使用模型本身品牌图标</span></div>
-      <div class="feat"><b>全面流畅优化</b><span>推荐减少主线程读写与冗余请求，AI 流式排版与滚动更顺滑</span></div>
-      <div class="feat"><b>刷视频与直播</b><span>上下滑刷视频与直播、实时弹幕互动、横屏长按两侧 2 倍速</span></div>
+      <div class="feat"><b>三套界面风格</b><span>原UI、迎新春、玻璃三选一；玻璃评论区观感同步修复</span></div>
+      <div class="feat"><b>推荐加载更快</b><span>提前补全视频详情与播放地址缓存，更多游戏与长音乐分区</span></div>
+      <div class="feat"><b>干净畅玩 Toy</b><span>接入官方 Toy 桥协议，支持登录、云存档与作品完整能力</span></div>
+      <div class="feat"><b>主播随手刷新</b><span>主页「正在直播」横条刷新换主播，也可直接搜索直播间</span></div>
+      <div class="feat"><b>细节体验修复</b><span>长按 0.5 秒触发倍速、控制层正常唤出、评论框贴合导航栏上方</span></div>
+      <div class="feat"><b>UP 主直达主页</b><span>推荐页点击头像或昵称进入主页，横屏按钮移至视频下方</span></div>
     </div>
   </div>
 
   <div class="card">
-    <h2>0.0.9 更新内容</h2>
+    <h2>0.1.0 更新内容</h2>
     <ul class="notes">
-      <li>界面风格升级为「原UI / 迎新春 / 玻璃」三选一，玻璃主题采用类导航栏磨砂玻璃质感与柔光背景</li>
-      <li>优化推荐算法：跨主页与推荐页持久记录已曝光视频，随机混流新内容，退出重进不再反复刷到同一视频</li>
-      <li>贡献者中的 AI 图标更换为 DeepSeek、腾讯混元、Kimi 模型官方品牌图标</li>
-      <li>流畅度全面优化：推荐页减少主线程读写与冗余请求、按需加载评论与预取、AI 流式排版与滚动更顺滑</li>
-      <li>AI 聊天框加高改版：左下角选择模型，右下角发送，发送旁集成深度思考与联网搜索开关</li>
-      <li>AI 导航图标与页面图标重绘优化</li>
-      <li>AI 页面右上角新增三横线侧边栏，支持新建对话、历史对话恢复与删除</li>
+      <li>AI 助手暂时关闭，底部导航栏不再显示 AI 助手分区（相关代码保留，便于后续恢复）</li>
+      <li>修复多处 Bug 与兼容性问题：安卓 8.0 导航栏适配、AI 历史读写竞态、请求取消误重试、跨页面异步数据串写与历史原子落盘</li>
+      <li>修复推荐页刷视频时某些视频加载时间过长的问题：提前补全搜索类分区视频的详情与播放地址缓存</li>
+      <li>推荐页点击 UP 主头像或昵称可直接前往其个人主页</li>
+      <li>修复玻璃 UI 打开评论区时的观感问题：评论抽屉与输入框改为不透明面板背景，分割线适配主题</li>
+      <li>推荐页游戏分区新增脑叶公司、致命公司、鹅鸭杀、森林之子、戴森球计划、深岩银河、缺氧、猛兽派对等游戏</li>
+      <li>继续修复无法游玩哔哩哔哩 Toy 的 bug：接入官方 biliInjectV2 桥协议，兼容官方 toy-sdk 与父壳中转，保留官方 SDK 完整能力</li>
+      <li>优化音乐分区 VOCALOID 算法：改为按播放量优先推荐热门曲目，减少冷门新歌混入</li>
+      <li>音乐分区新增「长音乐」子分区，优先推荐 10 分钟以上的长音乐与合集</li>
+      <li>修复推荐页竖屏视频观感过小的问题：竖屏播放区域增加模糊封面背景填充，弱化黑边</li>
+      <li>推荐页横屏播放入口移到视频展示下方，点击即可横屏播放</li>
+      <li>删除推荐页直播分区；看直播可通过搜索切换「直播」搜索直播间，或在主页「正在直播」横条刷新换主播</li>
+      <li>修复轻点屏幕左右两侧也会触发倍速加速的问题：需长按约 0.5 秒才触发 2 倍速</li>
+      <li>修复主页点击视频进入后再点击画面无法唤出全屏等控制画面的问题</li>
+      <li>视频评论区的「发一条评论」输入框固定在底部导航栏上方，键盘弹出时自动上移</li>
+      <li>优化流畅度：预取并发去重与详情回填、减少无效网络重试、列表稳定 key 与输入框解析缓存</li>
     </ul>
   </div>
 
   <div class="card">
     <h2>开源仓库与版本区分</h2>
     <ul class="notes">
-      <li>官网正式版：版本号 <b>0.0.9</b>，包名 <b>app.Bilibili.go</b>（通过上方下载按钮获取）</li>
-      <li>GitHub 特制版：版本号 <b>GitHub0.0.9</b>，包名 <b>GitHub.bilibili.go</b>，桌面名称 Bilibili go GH</li>
-      <li>两个版本包名不同，可在同一台手机共存；GitHub 特制版不内置模型网关，需在应用内自行配置模型服务</li>
+      <li>官网正式版：版本号 <b>0.1.0</b>（versionCode 16），包名 <b>app.Bilibili.go</b>（通过上方下载按钮获取）</li>
+      <li>GitHub 特制版：版本号 <b>GitHub0.1.0</b>（versionCode 16），包名 <b>GitHub.bilibili.go</b>，桌面名称 Bilibili go GH</li>
+      <li>两个版本包名不同，可在同一台手机共存；GitHub 特制版不内置私有网关配置，AI 助手在 0.1.0 中暂时关闭</li>
       <li>开源仓库基于 GPL-3.0 协议公开源码与构建说明</li>
     </ul>
     <p style="margin-top:16px;display:flex;flex-direction:column;align-items:center;gap:10px">
       <a class="btn" href="https://github.com/2997669349awa-blip/BilibiliGo" target="_blank" rel="noopener">GitHub 开源仓库（源码）</a>
-      <a class="btn" href="https://github.com/2997669349awa-blip/BilibiliGo/releases/tag/GitHub0.0.9" target="_blank" rel="noopener" style="background:#24292f">下载 GitHub 特制版</a>
+      <a class="btn" href="https://github.com/2997669349awa-blip/BilibiliGo/releases/tag/GitHub0.1.0" target="_blank" rel="noopener" style="background:#24292f">下载 GitHub 特制版</a>
     </p>
   </div>
 
